@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=
+    , initial-scale=1.0">
+    <title>my task</title>
+</head>
+<body>
+    <h1>javascript</h1>
+
+    <script>
+
+        console.log("-----TASK1 STUDENT ATTENDANCE CHECKER------------")
+
+        let totalClasses = 100;
+        let attendClasses = 65;
+        let attendance = (attendClasses / totalClasses) * 100;
+
+        console.log("Total Classes:", attendClasses);
+        console.log("Attended Classes:", attendClasses);
+        console.log("Attendance Percentage:", attendance +"%");
+
+        if(attendance < 75){
+            console.log("Low Attendance Warning");
+        }
+
+        console.log("---------TASK 2 ATM WITHDRAWAL SYSTEM (IF...ELSE)-----------")
+
+        let accountBalance = 10000;
+        let withdrawalAmount = 3000;
+
+        if (withdrawalAmount > 0 && withdrawalAmount <= accountBalance) {
+
+        accountBalance = accountBalance - withdrawalAmount;
+
+        console.log("Withdrawal Successful");
+        console.log("Remaining Balance: ₹" + accountBalance);
+
+        } else {
+        console.log("Invalid Amount or Insufficient Balance");
+        }
+
+
+        console.log("----------TASK 3 STUDENT GRADE CALCULATOR (if....else)-------")
+
+        var tamil = 85;
+        var english = 75;
+        var mathematics = 90;
+        var science = 80;
+        var socialScience = 70;
+
+        var total = tamil + english + mathematics + science + socialScience;
+
+        var percentage = (total / 500) * 100;
+
+        var grade;
+        var result;
+
+        if (tamil < 35 || english < 35 || mathematics < 35 || science < 35 || socialScience < 35) {
+        grade = "E";
+        result = "Fail";
+        }
+        else if (percentage >= 90) {
+        grade = "A+";
+        result = "Pass";
+        }
+       else if (percentage >= 80) {
+       grade = "A";
+       result = "Pass";
+       }
+       else if (percentage >= 70) {
+       grade = "B";
+       result = "Pass";
+       }
+      else if (percentage >= 60) {
+      grade = "C";
+      result = "Pass";
+      }
+      else if (percentage >= 50) {
+      grade = "D";
+      result = "Pass";
+      } 
+      else {
+      grade = "E";
+      result = "Pass";
+      }
+
+      console.log("Total Marks:", total);
+      console.log("Percentage:", percentage + "%");
+
+      console.log("Grade:", grade);
+      console.log("Result:", result);
+
+
+
+    </script>
+    
+</body>
+</html>
